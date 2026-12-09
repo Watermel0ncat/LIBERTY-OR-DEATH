@@ -1,0 +1,14 @@
+{
+  "name": "liberty-or-death-multiplayer",
+  "version": "1.0.0",
+  "description": "Multiplayer server for Liberty or Death FPS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "express": "^4.18.2"
+  }
+}
